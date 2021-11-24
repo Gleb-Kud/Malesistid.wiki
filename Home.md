@@ -5,7 +5,7 @@
 Selleks et hakata kasutama meie repositooriumis olevaid veebilehti, Teil peavad olema alla laaditud kõik .png ja .jpg failid.
 
 
-Meil on olemas kokku kaheksa vahelehte - üks peamine leht, mis viib teisele vahelehe, kus asub menüü, ning kuus vahelehte eraldi iga nupu jaoks.
+Meil on olemas kokku kaheksa vahelehte - üks peamine leht, mis viib teisele vahelehele, kus asub menüü, ning kuus vahelehte eraldi iga nupu jaoks.
 
 Peale kõigi .html failide, peab Teil olema alla laaditud _ühine.css_ fail, mida tuleb vaja kõigi nuppude vahelehtede kuvamiseks.
 
