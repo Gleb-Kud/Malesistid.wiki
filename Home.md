@@ -7,7 +7,7 @@ Selleks et hakata kasutama meie repositooriumis olevaid veebilehti, Teil peavad 
 
 Meil on olemas kokku kaheksa vahelehte - üks peamine leht, mis viib teisele vahelehele, kus asub menüü, ning kuus vahelehte eraldi iga nupu jaoks.
 
-Peale kõigi .html failide, peab Teil olema alla laaditud _ühine.css_ fail, mida tuleb vaja kõigi nuppude vahelehtede kuvamiseks.
+Peale kõigi .html failide, peab Teil olema alla laaditud _ühine.css_ fail, mida läheb vaja kõigi nuppude vahelehtede kuvamiseks.
 
 Esimesele ja teisele lehele eraldi .css faile ei ole. 
 
