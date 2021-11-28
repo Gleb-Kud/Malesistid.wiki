@@ -10,6 +10,7 @@ Meil on olemas kokku kaheksa vahelehte - üks peamine leht, mis viib teisele vah
 Peale kõigi .html failide, peab Teil olema alla laaditud _ühine.css_ fail, mida läheb vaja kõigi nuppude vahelehtede kuvamiseks.
 
 Esimesele ja teisele lehele eraldi .css faile ei ole. 
+Pealehe harul on esimese ja teise lehe .html failid, kõik ülejäänud on Main harul olemas.
 
 
 # Miks mul seda veebilehte võib vaja minna?
